@@ -52,6 +52,7 @@ tests:
         - pip
         - pytest
         - pytest-mock
+        - python-build
         - requests
         - setuptools
         - virtualenv
