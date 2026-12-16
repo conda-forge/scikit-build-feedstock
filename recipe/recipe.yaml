@@ -17,7 +17,6 @@ build:
   number: 0
   noarch: python
   script:
-    - rm tests/samples/issue-401-sdist-with-symlinks/VERSION
     - ${{ PYTHON }} -m pip install . --no-deps --ignore-installed --no-cache-dir -vvv
 
 requirements:
