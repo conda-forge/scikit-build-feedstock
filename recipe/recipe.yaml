@@ -3,7 +3,7 @@ schema_version: 1
 context:
   version: "1.0.1"
   sha256: 5c89d4ee1ee66af27b4a97b1abc302e773923d2e2ff44287074135d3e617e438
-  python_min: "3.8"
+  python_min: "3.11"
 
 package:
   name: scikit-build
@@ -27,12 +27,9 @@ requirements:
     - pip
     - python ${{ python_min }}.*
   run:
-    - distro
-    - packaging
     - python >=${{ python_min }}
-    - setuptools
-    - tomli
-    - typing-extensions
+    - scikit-build-core >=1.0
+    - setuptools >=66.1
 
 tests:
   - python:
@@ -52,10 +49,8 @@ tests:
         - cython
         - git
         - make
-        - path.py
         - pip
         - pytest
-        - pytest-cov
         - pytest-mock
         - requests
         - setuptools
@@ -68,7 +63,7 @@ tests:
 about:
   license: MIT
   license_file: LICENSE
-  summary: Improved build system generator for CPython C extensions.
+  summary: Improved build system generator for Python C/C++/Fortran/Cython extensions.
   homepage: http://github.com/scikit-build/scikit-build
   repository: http://github.com/scikit-build/scikit-build
   documentation: http://scikit-build.readthedocs.org
